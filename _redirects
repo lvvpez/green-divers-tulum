@@ -1,0 +1,43 @@
+# Wix legacy pages -> clean destinations (301)
+/blank /privacy-policy 301
+/blank-1 /accessibility 301
+/blank-2 /terms 301
+/blank-3 /refund-policy 301
+/book-online /contact 301
+/copy-of-cave-tech-dive-courses /cave-technical-dive-courses 301
+/search /tulum-diving-guides 301
+
+# Wix Bookings service pages -> clean service pages (301)
+/service-page/cenote-diving-guided-cavern-tour-1 /cenote-dives-guided 301
+/service-page/cenote-dive-2-guided-cavern-dives /cenote-dives-guided 301
+/service-page/guided-cave-dives-intro-or-full /cave-dives-guided 301
+/service-page/diving-courses-recreational /dive-courses-recreational 301
+/service-page/cave-technical-courses /cave-technical-dive-courses 301
+
+# Wix blog categories & member profiles (301)
+/blog/categories/* /blog 301
+/profile/* /about 301
+
+# Previous preview URLs (301)
+/request /contact 301
+/cenote-diving-tulum /cenote-dives-guided 301
+/cave-diving-tulum /cave-dives-guided 301
+/scuba-diving-courses-tulum /dive-courses-recreational 301
+/cave-diving-courses-tulum /cave-technical-dive-courses 301
+/post-are-the-cenotes-of-tulum-safe-for-recreational-scuba-divers /post/are-the-cenotes-of-tulum-safe-for-recreational-scuba-divers 301
+/post-cenote-the-pit-cavern-diving-heaven /post/cenote-the-pit-cavern-diving-heaven 301
+/post-deliciousstreetfoodintulum /post/deliciousstreetfoodintulum 301
+/post-dive-training-in-overhead-environment /post/dive-training-in-overhead-environment 301
+/post-first-time-diving-the-cenotes-around-tulum-which-ones-should-visit /post/first-time-diving-the-cenotes-around-tulum-which-ones-should-visit 301
+/post-intro-to-cave-diver-with-green-divers-tulum /post/intro-to-cave-diver-with-green-divers-tulum 301
+/post-newinstructor /post/newinstructor 301
+/post-sidemount-diving-what-is-it-and-is-it-for-me /post/sidemount-diving-what-is-it-and-is-it-for-me 301
+/post-tdi-advanced-nitrox-diver /post/tdi-advanced-nitrox-diver 301
+/post-the-top-cenotes-near-tulum-the-best-cavern-diving-in-mexico /post/the-top-cenotes-near-tulum-the-best-cavern-diving-in-mexico 301
+/post-travel-tips-tulum /post/travel-tips-tulum 301
+/post-what-are-the-5-golden-safety-rules-of-cave-diving /post/what-are-the-5-golden-safety-rules-of-cave-diving 301
+/post-what-is-diving-with-enriched-air-nitrox /post/what-is-diving-with-enriched-air-nitrox 301
+/post-what-makes-tulum-ideal-for-cave-diver-training /post/what-makes-tulum-ideal-for-cave-diver-training 301
+
+# Old Wix URLs linked from Marc's articles (301)
+/intro-to-cave-diver-training /intro-to-cave-course-tulum 301
